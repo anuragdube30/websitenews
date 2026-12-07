@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14110B" />
+      <stop offset="50%" stop-color="#2A1D0B" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <radialGradient id="glare1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 280) rotate(90) scale(320 520)">
+      <stop offset="0%" stop-color="#FFB52E" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0B0B0B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#g1)" />
+  <rect width="1280" height="720" fill="url(#glare1)" />
+  <!-- Chandelier & stage arches -->
+  <path d="M180 720V260C180 140 320 70 640 70C960 70 1100 140 1100 260V720" stroke="#FFB52E" stroke-opacity="0.22" stroke-width="3" />
+  <path d="M280 720V300C280 200 410 140 640 140C870 140 1000 200 1000 300V720" stroke="#FFB52E" stroke-opacity="0.16" stroke-width="2" />
+  <!-- Dramatic dual lead silhouettes -->
+  <circle cx="480" cy="270" r="82" fill="#0B0B0B" stroke="#FFB52E" stroke-opacity="0.45" stroke-width="2" />
+  <path d="M320 690C320 520 390 420 480 420C570 420 640 520 640 690" fill="#121212" stroke="#FFB52E" stroke-opacity="0.35" stroke-width="2" />
+  <circle cx="795" cy="285" r="78" fill="#0B0B0B" stroke="#FFB52E" stroke-opacity="0.55" stroke-width="2" />
+  <path d="M640 690C640 530 705 430 795 430C885 430 950 530 950 690" fill="#141414" stroke="#FFB52E" stroke-opacity="0.45" stroke-width="2" />
+  <!-- TV Broadcast frame -->
+  <rect x="64" y="54" width="1152" height="612" rx="22" stroke="#FFB52E" stroke-opacity="0.22" stroke-width="2" />
+  <circle cx="1140" cy="120" r="14" fill="#F23559" fill-opacity="0.85" />
+  <circle cx="1140" cy="120" r="26" stroke="#F23559" stroke-opacity="0.4" stroke-width="2" />
+</svg>

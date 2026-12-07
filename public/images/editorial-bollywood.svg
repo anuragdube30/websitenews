@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bolBg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A0B11" />
+      <stop offset="50%" stop-color="#22170A" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+    <radialGradient id="redCarpet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 520) rotate(90) scale(240 540)">
+      <stop offset="0%" stop-color="#F23559" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0B0B0B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bolBg)" />
+  <rect width="1280" height="720" fill="url(#redCarpet)" />
+  <!-- Cinema film reel + star bursts -->
+  <circle cx="640" cy="330" r="175" stroke="#FFB52E" stroke-opacity="0.38" stroke-width="3" />
+  <circle cx="640" cy="330" r="128" stroke="#FFB52E" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="14 10" />
+  <path d="M640 205L672 292L765 320L672 348L640 435L608 348L515 320L608 292L640 205Z" fill="#FFB52E" fill-opacity="0.28" stroke="#FFB52E" stroke-width="2.5" />
+  <circle cx="290" cy="210" r="6" fill="#FFB52E" fill-opacity="0.7" />
+  <circle cx="980" cy="240" r="8" fill="#FFB52E" fill-opacity="0.6" />
+  <circle cx="340" cy="490" r="5" fill="#F23559" fill-opacity="0.7" />
+  <circle cx="940" cy="480" r="5" fill="#FFB52E" fill-opacity="0.7" />
+</svg>

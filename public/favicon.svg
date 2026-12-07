@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="tsGold" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE08A" />
+      <stop offset="50%" stop-color="#FFB52E" />
+      <stop offset="100%" stop-color="#D48806" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0B0B0B" stroke="url(#tsGold)" stroke-width="2.5" />
+  <path d="M12 18H36V24H27V48H21V24H12V18Z" fill="url(#tsGold)" />
+  <path
+    d="M39.5 18C33.5 18 29.5 21.3 29.5 26.2C29.5 31.2 33.4 33.4 39.2 35C43.7 36.2 45.6 37.5 45.6 40C45.6 42.6 43.2 44.1 39.6 44.1C35.8 44.1 33.2 42.6 31.1 40.3L27.7 45C30.6 47.8 34.7 49.4 39.5 49.4C46.5 49.4 51.4 45.7 51.4 39.6C51.4 34 47.4 31.5 41.3 29.9C37.1 28.8 35.3 27.7 35.3 25.5C35.3 23.5 37.2 22.3 40 22.3C43 22.3 45.4 23.4 47.4 25.1L50.5 20.5C47.8 18.8 44 18 39.5 18Z"
+    fill="#FFFFFF"
+  />
+  <path d="M51 11L52.6 15.2L57 16.5L52.6 17.8L51 22L49.4 17.8L45 16.5L49.4 15.2L51 11Z" fill="#FFB52E" />
+</svg>

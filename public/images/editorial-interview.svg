@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#0E0E10" />
+  <circle cx="640" cy="360" r="360" fill="#FFB52E" fill-opacity="0.08" />
+  <!-- Studio Microphone Silhouette -->
+  <rect x="570" y="140" width="140" height="250" rx="70" fill="#1D1D21" stroke="#FFB52E" stroke-width="3" />
+  <line x1="600" y1="210" x2="680" y2="210" stroke="#FFB52E" stroke-opacity="0.5" stroke-width="3" />
+  <line x1="600" y1="250" x2="680" y2="250" stroke="#FFB52E" stroke-opacity="0.5" stroke-width="3" />
+  <line x1="600" y1="290" x2="680" y2="290" stroke="#FFB52E" stroke-opacity="0.5" stroke-width="3" />
+  <path d="M510 310C510 385 568 442 640 442C712 442 770 385 770 310" stroke="#FFB52E" stroke-width="3" />
+  <line x1="640" y1="442" x2="640" y2="560" stroke="#FFB52E" stroke-width="4" />
+  <rect x="540" y="560" width="200" height="20" rx="10" fill="#FFB52E" fill-opacity="0.7" />
+</svg>

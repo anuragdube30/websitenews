@@ -1,0 +1,31 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+dist-server/
+coverage/
+.vercel/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database backups & scratch exports (keep prisma/migrations/*.sql tracked)
+scratch/
+neon_backup.json
+*backup*.json
+*backup*.sql
+*.bak
+*.dump
+*.sql.gz
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="btsBg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0D0F" />
+      <stop offset="55%" stop-color="#211A0E" />
+      <stop offset="100%" stop-color="#0B0B0B" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#btsBg)" />
+  <!-- Studio spotlight beams -->
+  <polygon points="180,0 680,720 420,720 80,0" fill="#FFB52E" fill-opacity="0.09" />
+  <polygon points="1100,0 820,720 620,720 1000,0" fill="#FFB52E" fill-opacity="0.08" />
+  <!-- Film Clapperboard motif -->
+  <g transform="translate(360 190)">
+    <rect x="0" y="90" width="560" height="320" rx="18" fill="#181818" stroke="#FFB52E" stroke-width="3" />
+    <rect x="0" y="24" width="560" height="66" rx="10" fill="#232323" stroke="#FFB52E" stroke-width="2.5" transform="rotate(-6 0 90)" />
+    <line x1="60" y1="185" x2="500" y2="185" stroke="#FFB52E" stroke-opacity="0.35" stroke-width="2" />
+    <line x1="60" y1="255" x2="500" y2="255" stroke="#FFB52E" stroke-opacity="0.25" stroke-width="2" />
+    <line x1="60" y1="325" x2="360" y2="325" stroke="#FFB52E" stroke-opacity="0.25" stroke-width="2" />
+    <circle cx="465" cy="315" r="42" fill="#FFB52E" fill-opacity="0.18" stroke="#FFB52E" stroke-width="2.5" />
+    <polygon points="454,296 490,315 454,334" fill="#FFB52E" />
+  </g>
+  <!-- Camera lens ring -->
+  <circle cx="190" cy="540" r="85" stroke="#FFB52E" stroke-opacity="0.25" stroke-width="3" />
+  <circle cx="190" cy="540" r="52" stroke="#FFB52E" stroke-opacity="0.4" stroke-width="2" />
+</svg>

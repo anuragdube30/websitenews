@@ -1,0 +1,169 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-primary: #f7f7f8;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-elevated: #f1f2f4;
+  --text-primary: #111111;
+  --text-secondary: #4b5563;
+  --border-subtle: rgba(17, 17, 17, 0.1);
+  --border-gold: rgba(217, 140, 0, 0.38);
+  --accent-gold: #ffb52e;
+  --accent-gold-strong: #d98200;
+  --accent-breaking: #f23559;
+}
+
+.dark {
+  --bg-primary: #0b0b0b;
+  --bg-secondary: #151515;
+  --bg-card: #1c1c1c;
+  --bg-elevated: #222222;
+  --text-primary: #ffffff;
+  --text-secondary: #b8b8b8;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-gold: rgba(255, 181, 46, 0.32);
+  --accent-gold: #ffb52e;
+  --accent-gold-strong: #ffb52e;
+  --accent-breaking: #f23559;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.font-editorial {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-monogram {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+/* Breaking news ticker */
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 34s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+/* Editorial rich-text typography */
+.article-prose {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+.article-prose h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.85rem;
+  color: var(--text-primary);
+  border-left: 3px solid #ffb52e;
+  padding-left: 0.75rem;
+}
+
+.article-prose h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.article-prose p {
+  margin-bottom: 1.15rem;
+}
+
+.article-prose ul,
+.article-prose ol {
+  margin: 1rem 0 1.25rem 1.4rem;
+}
+
+.article-prose ul {
+  list-style-type: disc;
+}
+
+.article-prose ol {
+  list-style-type: decimal;
+}
+
+.article-prose li {
+  margin-bottom: 0.45rem;
+}
+
+.article-prose blockquote {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid #ffb52e;
+  background-color: var(--bg-elevated);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 1.125rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.article-prose a {
+  color: #ffb52e;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.article-prose img {
+  border-radius: 0.75rem;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--border-subtle);
+}
+
+.article-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.article-prose th,
+.article-prose td {
+  border: 1px solid var(--border-subtle);
+  padding: 0.65rem 0.85rem;
+  text-align: left;
+}
+
+.article-prose th {
+  background-color: var(--bg-elevated);
+  font-weight: 600;
+}
+
+.article-prose iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.75rem;
+  margin: 1.5rem 0;
+}
